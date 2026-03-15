@@ -1,0 +1,213 @@
+[gd_scene format=3 uid="uid://csdy1t6j24awl"]
+
+[ext_resource type="Script" uid="uid://dp2n7mjbhsl8j" path="res://menu/main/main_menu.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://c514noc8ngc4x" path="res://menu/main/dark_dirt.png" id="4"]
+[ext_resource type="PackedScene" uid="uid://e22n700qhxqr" path="res://menu/options/options.tscn" id="5"]
+[ext_resource type="Theme" uid="uid://ckax6htygmelo" path="res://menu/theme/theme.tres" id="6"]
+[ext_resource type="Texture2D" uid="uid://ej6lqf2fptv8" path="res://menu/button.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://blcjvv0p0a6v8" path="res://menu/button_pressed.png" id="7_hsmm5"]
+[ext_resource type="Texture2D" uid="uid://cfh73c8wnvgol" path="res://menu/button_hover.png" id="8_tutt7"]
+[ext_resource type="Texture2D" uid="uid://h208mfx7dyy2" path="res://menu/button_focus.png" id="9_d3hm1"]
+
+[node name="MainMenu" type="Control" unique_id=907312444]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("6")
+script = ExtResource("3")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1595325360]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4")
+stretch_mode = 1
+
+[node name="TitleScreen" type="VBoxContainer" parent="." unique_id=1084194038]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ButtonHolder" type="HBoxContainer" parent="TitleScreen" unique_id=1980683179]
+layout_mode = 2
+size_flags_vertical = 2
+alignment = 1
+
+[node name="MainButtons" type="VBoxContainer" parent="TitleScreen/ButtonHolder" unique_id=1616985172]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Start" type="TextureButton" parent="TitleScreen/ButtonHolder/MainButtons" unique_id=579848220]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="TitleScreen/ButtonHolder/MainButtons/Start" unique_id=77041609]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = -14.0
+offset_right = -6.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "开始游戏"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Options" type="TextureButton" parent="TitleScreen/ButtonHolder/MainButtons" unique_id=744132956]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="TitleScreen/ButtonHolder/MainButtons/Options" unique_id=1291164280]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -1.0
+offset_right = 2.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "选项"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exit" type="TextureButton" parent="TitleScreen/ButtonHolder/MainButtons" unique_id=1085952085]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="TitleScreen/ButtonHolder/MainButtons/Exit" unique_id=1012941617]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 5.0
+offset_top = -11.0
+offset_right = 5.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "退出grayworld"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="TitleScreen" unique_id=431720314]
+layout_mode = 2
+
+[node name="StartGame" type="HBoxContainer" parent="." unique_id=1740193189]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="StartButtons" type="VBoxContainer" parent="StartGame" unique_id=1117719125]
+layout_mode = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Spacer" type="Control" parent="StartGame/StartButtons" unique_id=111995415]
+layout_mode = 2
+
+[node name="RandomBlocks" type="TextureButton" parent="StartGame/StartButtons" unique_id=2086445001]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="StartGame/StartButtons/RandomBlocks" unique_id=1432461485]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "Random Blocks"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="FlatGrass" type="TextureButton" parent="StartGame/StartButtons" unique_id=2131543309]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="StartGame/StartButtons/FlatGrass" unique_id=1990852620]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "Flat Grass"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BackToTitle" type="TextureButton" parent="StartGame/StartButtons" unique_id=2145470706]
+layout_mode = 2
+texture_normal = ExtResource("7")
+texture_pressed = ExtResource("7_hsmm5")
+texture_hover = ExtResource("8_tutt7")
+texture_focused = ExtResource("9_d3hm1")
+
+[node name="Label" type="Label" parent="StartGame/StartButtons/BackToTitle" unique_id=681270147]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -1.0
+offset_bottom = -18.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 60
+text = "Back"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Options" parent="." unique_id=1502127766 instance=ExtResource("5")]
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[connection signal="pressed" from="TitleScreen/ButtonHolder/MainButtons/Start" to="." method="_on_Start_pressed"]
+[connection signal="pressed" from="TitleScreen/ButtonHolder/MainButtons/Options" to="." method="_on_Options_pressed"]
+[connection signal="pressed" from="TitleScreen/ButtonHolder/MainButtons/Exit" to="." method="_on_Exit_pressed"]
+[connection signal="pressed" from="StartGame/StartButtons/RandomBlocks" to="." method="_on_RandomBlocks_pressed"]
+[connection signal="pressed" from="StartGame/StartButtons/FlatGrass" to="." method="_on_FlatGrass_pressed"]
+[connection signal="pressed" from="StartGame/StartButtons/BackToTitle" to="." method="_on_BackToTitle_pressed"]

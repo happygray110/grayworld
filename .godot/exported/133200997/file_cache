@@ -1,0 +1,9 @@
+res://menu/ingame/pause_menu.tscn::fa4ee6d7570d94d0f40e9d065a8904de::1770296957::res://.godot/exported/133200997/export-ab0585f44c1f2b3005c0a7ed398d8ffd-pause_menu.scn
+res://menu/main/main_menu.tscn::e71f1716c49c5d0e9004408b227bfccd::1770297747::res://.godot/exported/133200997/export-68df51dd90032ea28be867a243678087-main_menu.scn
+res://menu/options/options.tscn::b9b824cc50316c4b2b454aa236828817::1770296957::res://.godot/exported/133200997/export-a78bb18cc5680895f6bdf121574a87ae-options.scn
+res://menu/theme/theme.tres::0a8c9d1700ad58956f6034ed9a5242eb::1770296957::res://.godot/exported/133200997/export-0c4c6d754808247f6d897176df4bbabe-theme.res
+res://player/player.tscn::fc967045acfa6ff2a00048e80472a1f8::1770296957::res://.godot/exported/133200997/export-753d15e03e0182f9d550ac833b42bb41-player.scn
+res://world/textures/material.tres::3f2965285ff57c16a2b21177acc878fa::1770296957::res://.godot/exported/133200997/export-1c2d208d461bc5d08ef81100ca192a71-material.res
+res://world/world.tscn::6f4079f88337e0f1d53c2e0ebd570e0d::1770296957::res://.godot/exported/133200997/export-47749b605ed9c7a5a39a491f936b1e42-world.scn
+res://default_bus_layout.tres::701848ec73200df7e4db32fefd4239d4::1770512970::res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
+res://default_env.tres::de3d21b5b6e2dd99d2b881b198cb91d5::1770296957::res://.godot/exported/133200997/export-7cf3fd67ad9f55210191d77b582b8209-default_env.res
